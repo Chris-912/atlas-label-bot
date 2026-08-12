@@ -1,0 +1,18 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "style": {
+    "voice": "imperative",
+    "separator": ", ",
+    "no_articles": true,
+    "no_pronouns": true,
+    "no_ing_forms": true,
+    "max_words": 20,
+    "max_atomic_actions": 3
+  },
+  "forbidden_verbs": ["adjust", "manipulate", "inspect", "check", "examine", "reach", "move", "transfer"],
+  "forbidden_terms": ["it", "this", "that", "them", "the", "a", "an", "tool", "object", "thing"],
+  "hand_format": "with {side} hand",
+  "label_requires": "goal-oriented hand-object interaction only",
+  "do_not_label": "walking, looking, idle, face/camera touch, no hand-object interaction",
+  "example": "hold blister pack with left hand, cut blister pack with scissors in right hand"
+}

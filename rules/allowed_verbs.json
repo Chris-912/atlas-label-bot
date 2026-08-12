@@ -1,0 +1,53 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "policy": "use_concrete_observable_verbs_only",
+  "forbidden_in_labels": [
+    "adjust",
+    "manipulate",
+    "inspect",
+    "check",
+    "examine",
+    "reach",
+    "move",
+    "transfer"
+  ],
+  "preferred_verbs_examples": [
+    "pick",
+    "pick up",
+    "put",
+    "put down",
+    "place",
+    "move",
+    "open",
+    "close",
+    "push",
+    "pull",
+    "rotate",
+    "turn",
+    "press",
+    "tap",
+    "hold",
+    "release",
+    "grab",
+    "lift",
+    "lower",
+    "slide",
+    "insert",
+    "remove",
+    "wipe",
+    "pour",
+    "stir",
+    "cut",
+    "fold",
+    "unfold",
+    "iron"
+  ],
+  "avoid_when_concrete_alternative_exists": [
+    "adjust",
+    "manipulate",
+    "inspect",
+    "check",
+    "examine"
+  ],
+  "notes": "Use the most specific verb supported by visible evidence. Do not substitute vague verbs when a concrete action is identifiable."
+}

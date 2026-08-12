@@ -1,0 +1,21 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "require_hand_when": [
+    "single_hand_action",
+    "distinct_hand_roles",
+    "simultaneous_actions"
+  ],
+  "allowed_values": ["left", "right", "both", "unknown"],
+  "label_patterns": {
+    "left": ["with left hand", "left hand"],
+    "right": ["with right hand", "right hand"],
+    "both": ["with both hands", "both hands"]
+  },
+  "unknown_hand_policy": "flag_for_review_do_not_invent",
+  "simultaneous_actions": {
+    "enabled": true,
+    "example": "iron white shirt with right hand, hold shirt with left hand",
+    "notes": "When two relevant hand actions occur at once, include both in chronological/relevant order."
+  },
+  "notes": "Do not guess left vs right. If hand cannot be determined from video, flag UNCERTAIN for human review."
+}

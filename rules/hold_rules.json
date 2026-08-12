@@ -1,0 +1,19 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "hold_labeling": {
+    "enabled": true,
+    "label_manipulable_objects": true,
+    "do_not_hold_label_stationary": ["table", "wall", "window", "shelf", "floor", "counter"],
+    "when_other_hand_acts": "label hold {object} with {hand} for manipulable objects",
+    "wipe_stationary_example": "wipe window with cloth in right hand",
+    "notes": "Do not label holding large stationary objects. Label hold for cup/cloth/tools when other hand acts."
+  },
+  "hand_exchange": {
+    "approved_patterns": [
+      "pass {object} in right hand to left hand",
+      "hand over {object} in right hand to left hand",
+      "switch {object} from right hand to left hand"
+    ],
+    "rejected_patterns": ["transfer", "put cup in right hand to left hand", "give cup in right hand to left hand"]
+  }
+}

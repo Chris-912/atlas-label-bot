@@ -1,0 +1,21 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "policy": "only_observable_descriptors",
+  "use_specific_names_when_visible": true,
+  "generic_terms_to_avoid": [
+    "thing",
+    "item",
+    "object",
+    "stuff",
+    "device",
+    "something"
+  ],
+  "pronouns_forbidden": ["it", "this", "that", "them"],
+  "articles_forbidden": ["a", "an", "the"],
+  "examples": {
+    "good": "iron white shirt with right hand",
+    "bad_article": "iron the white shirt with right hand",
+    "bad_pronoun": "hold it with left hand"
+  },
+  "notes": "Name the object explicitly. Use specific descriptors (e.g. white shirt) when the video supports them. Do not invent object identity."
+}

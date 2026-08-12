@@ -1,0 +1,17 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "policy": "imperative_not_present_participle",
+  "forbidden_ing_action_starts": true,
+  "examples": {
+    "good": ["iron shirt", "hold shirt", "fold clothes"],
+    "bad": ["ironing shirt", "holding shirt", "folding clothes"]
+  },
+  "forbidden_vague_descriptors": [
+    "quickly",
+    "slowly",
+    "carefully",
+    "gently",
+    "roughly"
+  ],
+  "notes": "Use action/imperative form (iron shirt), not -ing scene descriptions (ironing shirt), unless the current deck specifies otherwise."
+}

@@ -1,0 +1,66 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "source": "User-provided Atlas labeling standards (Aug 2026)",
+  "philosophy": "Accuracy over maximum granularity. Video is source of truth.",
+  "what_requires_label": [
+    "Goal-oriented hand-object actions relevant to the task",
+    "Left hand and right hand usage during hand-object interactions",
+    "Object transfers between hands (pass, hand over, switch, set — not transfer/move)",
+    "Hold manipulable objects when another hand performs a task",
+    "Tool-in-hand phrasing when tool is visible (cut tape with scissors in right hand)"
+  ],
+  "do_not_label": [
+    "Walking or navigation",
+    "Looking / inspecting / checking without hand-object interaction",
+    "Idle gestures",
+    "Camera or face touches",
+    "Irrelevant side actions",
+    "No hand-object interaction",
+    "Intent phrases (to cut, to close, to tighten)",
+    "Holding large stationary objects (table, wall, window) unless wiping requires tool phrasing only"
+  ],
+  "style": {
+    "voice": "imperative",
+    "separator": ", ",
+    "alternate_separator": " and ",
+    "action_order": "chronological",
+    "format": "{verb} {object} with {hand} hand",
+    "no_articles": true,
+    "no_pronouns": true,
+    "no_ing_forms": true,
+    "no_scene_description": true,
+    "max_words": 20,
+    "max_atomic_actions": 3,
+    "max_separators": 2
+  },
+  "segment_policy": {
+    "do_not_change_timestamps": true,
+    "starts_when": "hands begin engaging toward an object",
+    "ends_when": "hands disengage or goal changes",
+    "max_duration_seconds": 10,
+    "no_action_only_when": "hands touch nothing or idle/irrelevant >5s",
+    "no_bleeding": "do not include actions from neighboring segments"
+  },
+  "labeling_modes": {
+    "dense": "Exact actions, objects, tools, micro-actions when identifiable",
+    "coarse": "Main goal within 10s when too many micro-actions; still accurate"
+  },
+  "numericals": {
+    "avoid_bare_digits": true,
+    "prefer": "plural noun or word number (three knives)"
+  },
+  "hands": {
+    "specify_when_applicable": true,
+    "allowed_values": ["left hand", "right hand", "both hands"],
+    "hand_exchange_verbs": ["pass", "hand over", "switch", "set"],
+    "forbidden_exchange_verbs": ["transfer", "move", "give", "put", "handover"]
+  },
+  "label_constraints": {
+    "min_length": 3,
+    "max_length": 500,
+    "max_words": 20,
+    "max_atomic_actions": 3,
+    "require_observable_verbs": true
+  },
+  "uncertainty_policy": "If uncertain, flag for review — do not guess or hallucinate"
+}

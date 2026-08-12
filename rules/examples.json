@@ -1,0 +1,60 @@
+{
+  "version": "0.3.0-atlas-standards",
+  "approved_examples": [
+    {
+      "label": "iron white shirt with right hand, hold shirt with left hand"
+    },
+    {
+      "label": "unfold paper with left hand, pick up brush with right hand"
+    },
+    {
+      "label": "pass baking tray in right hand to left hand"
+    },
+    {
+      "label": "hold blister pack with left hand, cut blister pack with scissors in right hand"
+    },
+    {
+      "label": "pick up cup with left hand, place cup on table with left hand"
+    },
+    {
+      "label": "hold cup with left hand, wipe cup with cloth in right hand"
+    },
+    {
+      "label": "wipe window with cloth in right hand"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "label": "adjust shirt with right hand",
+      "reason": "Forbidden vague verb — use shift, reposition, align, fold, etc."
+    },
+    {
+      "label": "transfer cup in right hand to left hand",
+      "reason": "Use pass or hand over — not transfer"
+    },
+    {
+      "label": "pick up 3 knives with right hand",
+      "reason": "No bare digits — use 'pick up knives' or 'pick up three knives'"
+    },
+    {
+      "label": "pick up scissors to cut tape with right hand",
+      "reason": "Intent — label visible action: cut tape with scissors in right hand"
+    },
+    {
+      "label": "the spoon is picked with right hand",
+      "reason": "Scene description — use imperative: pick up spoon with right hand"
+    },
+    {
+      "label": "pick up cup place cup on table with left hand",
+      "reason": "Missing separator — use comma between atomic actions"
+    },
+    {
+      "label": "reach for cup with right hand",
+      "reason": "Do not label reach — extend segment if action cut off"
+    },
+    {
+      "label": "hold window with left hand, wipe window with cloth in right hand",
+      "reason": "Do not label holding large stationary objects"
+    }
+  ]
+}
