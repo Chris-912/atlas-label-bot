@@ -1,0 +1,120 @@
+﻿1
+0:00.0
+→
+0:04.9
+(4.9s)
+19w
+⚠ 35%
+place blister in packet with left hand, hold scissors with right hand, pick up blister pack with left hand
+2
+0:04.9
+→
+0:09.8
+(4.9s)
+14w
+⚠ 25%
+hold blister pack with left hand, cut blister pack with scissors in right hand
+3
+0:09.8
+→
+0:14.8
+(4.9s)
+14w
+44%
+hold blister pack with left hand, cut blister pack with scissors in right hand
+4
+0:14.8
+→
+0:19.7
+(4.9s)
+14w
+77%
+hold blister pack with left hand, cut blister pack with scissors in right hand
+5
+0:19.7
+→
+0:24.6
+(4.9s)
+11w
+⚠ 25%
+hold scissors with right hand, peel blister pack with both hands
+6
+0:24.6
+→
+0:29.5
+(4.9s)
+25w
+51%
+hold scissors with right hand, hold blister pack with right hand, peel blister pack with left hand, place blister pack on table with left hand
+7
+0:29.5
+→
+0:34.4
+(4.9s)
+12w
+⚠ 30%
+hold scissors with right hand, pick up blister pack with left hand
+8
+0:34.4
+→
+0:39.3
+(4.9s)
+14w
+⚠ 38%
+hold blister pack with left hand, cut blister pack with scissors in right hand
+9
+0:39.3
+→
+0:44.3
+(4.9s)
+14w
+⚠ 30%
+rotate blister pack with left hand, cut blister pack with scissors in right hand
+10
+0:44.3
+→
+0:49.2
+(4.9s)
+17w
+⚠ 22%
+hold blister pack with left hand, hold scissors with right hand, press blister pack with both hands
+11
+0:49.2
+→
+0:54.1
+(4.9s)
+11w
+⚠ 36%
+hold scissors with right hand, unwrap blister pack with both hands
+12
+0:54.1
+→
+0:59.0
+(4.9s)
+20w
+49%
+hold scissors with right hand, place blister pack in box with left hand, pick up blister pack with left hand
+13
+0:59.0
+→
+1:03.9
+(4.9s)
+19w
+49%
+hold scissors with right hand, hold blister pack with left hand, cut blister pack with scissors in right hand
+14
+1:03.9
+→
+1:08.8
+(4.9s)
+14w
+⚠ 30%
+hold blister pack with left hand, cut blister pack with scissors in right hand
+15
+1:08.8
+→
+1:13.8
+(4.9s)
+11w
+64%
+hold scissors with right hand, press blister pack with both hands
